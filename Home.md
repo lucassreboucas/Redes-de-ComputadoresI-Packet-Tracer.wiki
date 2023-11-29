@@ -1,4 +1,4 @@
-# Avaliação 2 - Simular Rede - Packet Tracer
+# Avaliação - Simular Rede - Packet Tracer
 Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
 
 Disciplina: Redes de Computadores I
