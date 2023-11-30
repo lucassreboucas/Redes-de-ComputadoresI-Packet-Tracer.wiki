@@ -1,4 +1,3 @@
-#IPs
 ## IPs Privados/Reservados
 
 * Classe A: 10.0.0.0
