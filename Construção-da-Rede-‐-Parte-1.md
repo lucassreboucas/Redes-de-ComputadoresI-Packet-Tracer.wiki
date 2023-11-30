@@ -31,6 +31,15 @@ A rede 3 deve conter 5 computadores com endereços LAN Classe C
 * Intervalo de IPs selecionados para a rede 3: 192.168.0.2 a 192.168.0.11
 * Default Gateway: 192.168.0.1
 
+![Rede 3 - Classe C](https://github.com/lucassr02/Redes-de-ComputadoresI-Packet-Tracer/blob/main/img/Rede3-ClasseC.PNG)
+
+* Todos os 5 computadores da rede 3 foram ligados a um SWITCH.
+
+## Interligando as redes
+
+Para interligar as 3 redes, foi feito uso do **ROUTER**.
+
+ 
 
 
 
