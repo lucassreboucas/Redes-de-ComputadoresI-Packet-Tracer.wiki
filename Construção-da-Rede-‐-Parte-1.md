@@ -57,17 +57,3 @@ Para interligar as 3 redes, foi feito uso do **ROUTER**, de modo que, devidament
 * Classe C: 192.168.0.1  
 
 ![Interligar com Router](https://github.com/lucassr02/Redes-de-ComputadoresI-Packet-Tracer/blob/main/img/Parte1.PNG)
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
