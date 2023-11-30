@@ -1,4 +1,4 @@
-# O que deve ser feito?
+# Instruções para a parte 1 do projeto
 Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam
 conectados em rede com internet. Diante de problema, contratou você que é o responsável
 por tecnologia para organizar e montar toda a rede!
@@ -22,3 +22,4 @@ rápida para transferir muitos arquivos.
 * Interligar cada rede com 2 HUB's e 3 Switch's;
 * Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado).
 * Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
+
